@@ -1,0 +1,27 @@
+
+---
+
+## Requisitos Previos
+Antes de ejecutar el proyecto, se debe contar con:
+
+- Python 3.8 o superior
+- Acceso a una terminal o consola de comandos
+- Un editor de código (recomendado: Visual Studio Code)
+
+---
+
+## Instalación y Ejecución del Proyecto (Paso a Paso)
+
+Para que el archivo `proyecto_ml_arbol_decision.py` se ejecute sin problemas y todas las librerías funcionen correctamente, sigue los pasos a continuación en el orden indicado.
+
+---
+
+### Paso 1: Descargar o clonar el proyecto
+Descarga el proyecto o clónalo desde el repositorio y verifica que la estructura de carpetas sea la correcta.
+
+---
+
+### Paso 2: Crear un entorno virtual (opcional pero recomendado)
+
+```bash
+python -m venv venv
